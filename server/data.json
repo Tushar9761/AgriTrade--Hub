@@ -1,0 +1,66 @@
+{
+  "roles": [
+    {
+      "id": "51c8",
+      "name": "farmer"
+    },
+    {
+      "id": "84f9",
+      "name": "admin"
+    },
+    {
+      "id": "5917",
+      "name": "merchant"
+    }
+  ],
+  "users": [
+    {
+      "id": "de93",
+      "name": "Suryansh Singh",
+      "email": "jaiho@gmail.com",
+      "mobile": "9528487817",
+      "password": "1234",
+      "role": "farmer"
+    },
+    {
+      "id": "ba05",
+      "name": "tushar dixit",
+      "email": "admin@gmail.com",
+      "mobile": "9528487817",
+      "password": "1234",
+      "role": "merchant"
+    },
+    {
+      "id": "35e5",
+      "name": "lavish kamboj",
+      "email": "lk@gmail.com",
+      "mobile": "9876543216",
+      "password": "1234",
+      "role": "merchant"
+    },
+    {
+      "id": "3bf6",
+      "name": "Akshit Kumar",
+      "email": "ak@gmail.com",
+      "mobile": "9876534576",
+      "password": "123456",
+      "role": "farmer"
+    },
+    {
+      "id": "8123",
+      "name": "kavya dixit",
+      "email": "kd@gmail.com",
+      "mobile": "6235628262",
+      "password": "123456",
+      "role": "farmer"
+    },
+    {
+      "id": "c385",
+      "name": "Ajeet Dobhal",
+      "email": "AJ@gmail.com",
+      "mobile": "7654325364",
+      "password": "123",
+      "role": "merchant"
+    }
+  ]
+}
